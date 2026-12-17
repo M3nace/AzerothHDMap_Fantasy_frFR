@@ -1,0 +1,11 @@
+package-as: AzerothHDMap_Fantasy_frFR
+
+manual-changelog:
+    filename: CHANGELOG.md
+    markup-type: markdown
+
+ignore:
+    - tools
+    - screenshots
+    - icon.png
+    - README.md

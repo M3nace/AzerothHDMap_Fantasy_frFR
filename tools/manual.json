@@ -1,0 +1,140 @@
+{
+ "_comment": "Labels the OCR missed or cut: box in full-size pixels (4096x3072 canvas), French text ('' = erase only). 'above': labels with a small 'THE' line above them to erase too. 'shift': [[English label start, dx, dy]] moves the French text only.",
+ "1414": {
+  "labels": [
+   {
+    "box": [
+     1432,
+     1313,
+     2530,
+     1425
+    ],
+    "fr": "Kalimdor"
+   }
+  ]
+ },
+ "947": {
+  "labels": [
+   {
+    "box": [
+     450,
+     1225,
+     1340,
+     1337
+    ],
+    "fr": "Kalimdor"
+   }
+  ]
+ },
+ "azshara": {
+  "labels": [
+   {
+    "box": [
+     2080,
+     1520,
+     2600,
+     1615
+    ],
+    "fr": "Baie des tempêtes"
+   }
+  ]
+ },
+ "deadwindpass": {
+  "labels": [
+   {
+    "box": [
+     2860,
+     640,
+     3490,
+     940
+    ],
+    "fr": "Marais des Chagrins"
+   }
+  ]
+ },
+ "dustwallowmarsh": {
+  "labels": [
+   {
+    "box": [
+     2860,
+     430,
+     3155,
+     530
+    ],
+    "fr": "Ile d'Alcaz"
+   },
+   {
+    "box": [
+     1670,
+     1740,
+     2010,
+     1830
+    ],
+    "fr": "Ruines Cognepierres"
+   },
+   {
+    "box": [
+     2090,
+     1905,
+     2200,
+     1955
+    ],
+    "fr": ""
+   }
+  ]
+ },
+ "stranglethornvale": {
+  "labels": [
+   {
+    "box": [
+     930,
+     2000,
+     1170,
+     2110
+    ],
+    "fr": "Baie-du-Butin"
+   }
+  ]
+ },
+ "winterspring": {
+  "labels": [
+   {
+    "box": [
+     1770,
+     685,
+     2135,
+     800
+    ],
+    "fr": "Pluie-d'Étoiles"
+   }
+  ]
+ },
+ "silithus": {
+  "labels": [
+   {
+    "box": [
+     1890,
+     940,
+     2175,
+     1035
+    ],
+    "fr": "Fort cénarien"
+   }
+  ]
+ },
+ "silverpineforest": {
+  "above": [
+   "SEPULCHER"
+  ]
+ },
+ "darnassus": {
+  "above": [
+   "TEMPLE OF THE MOON"
+  ]
+ },
+ "stormwindcity": {
+  "above": [
+   "VALLEY"
+  ]
+ }
+}

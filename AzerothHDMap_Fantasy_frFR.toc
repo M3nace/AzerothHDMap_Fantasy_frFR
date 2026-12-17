@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Azeroth HD Map - Fantasy style (Français)
+## Title-frFR: Azeroth HD Map - Style Fantasy (Français)
+## Notes: The Fantasy style's maps with French place names. Requires Azeroth HD Map and its Fantasy style.
+## Notes-frFR: Les cartes du style Fantasy avec les noms de lieux en français. Nécessite Azeroth HD Map et son style Fantasy.
+## IconTexture: Interface\AddOns\AzerothHDMap\Media\icon
+## Author: M3nace
+## Version: @project-version@
+## Dependencies: AzerothHDMap
+## OptionalDeps: AzerothHDMap_Fantasy
+
+Manifest.lua

@@ -1,0 +1,26 @@
+name: Release
+
+# Push a tag (0.4.0, 0.4.0-beta1, 0.4.0-alpha1) to build the add-on zip and publish it
+# to GitHub Releases and CurseForge, with CHANGELOG.md as the changelog.
+on:
+  push:
+    tags: ["*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Package and publish
+        uses: BigWigsMods/packager@v2
+        with:
+          args: -p ${{ vars.CF_PROJECT_ID }} -n "{package-name}-{project-version}"
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
